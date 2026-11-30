@@ -129,14 +129,6 @@ VALUES
 ('P002', 'M002', 'PB001', '2026-10-02', 'Dalam Verifikasi'), 
 ('P003', 'M003', 'PB002', '2026-10-05', 'Terkirim');
 
--- Data Tabel Berkas Pendaftaraan --
-INSERT INTO pendaftaran 
-(id_pendaftaran, id_mahasiswa, id_program, tanggal_daftar, status_pengajuan)
-VALUES 
-('P001', 'M001', 'PB001', '2026-10-01', 'Diterima'), 
-('P002', 'M002', 'PB001', '2026-10-02', 'Dalam Verifikasi'), 
-('P003', 'M003', 'PB002', '2026-10-05', 'Terkirim');
-
 -- Tabel Berkas Pendaftaran --
 CREATE TABLE berkas_pendaftaran (
     id_berkas VARCHAR(10) PRIMARY KEY,
@@ -175,9 +167,9 @@ CREATE TABLE kategori (
 INSERT INTO kategori (id_kategori, nama_kategori, deskripsi)
 VALUES
 ('K001', 'Beasiswa Prestasi', 'Bantuan untuk mahasiswa berprestasi'),
-('K002', 'Bantuan Ekonomi', 'Bantuan untuk mahasiswa yang membutuhkan'),
-('K003', 'Bantuan Pendidikan', 'Bantuan untuk menunjang biaya pendidikan');
-
+('K002', 'Bantuan Pendidikan', 'Bantuan untuk menunjang biaya pendidikan'),
+('K003', 'Bantuan Ekonomi', 'Bantuan untuk mahasiswa yang membutuhkan');
+    
 -- Tabel Objek Bantuan --
 CREATE TABLE bantuan_objek (
     id_bantuan VARCHAR(10) PRIMARY KEY,
