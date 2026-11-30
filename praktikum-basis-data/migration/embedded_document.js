@@ -1,3 +1,5 @@
+// Embedded Document (Tabel mahasiswa, program_bantuan, kategori, dan objek_bantuan)
+
 // Embedded Document P001
 db.pendaftaran.updateOne(
   { _id: "P001" },
