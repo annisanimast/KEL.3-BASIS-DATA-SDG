@@ -122,12 +122,13 @@ CREATE TABLE pendaftaran (
 ) ENGINE=InnoDB;
 
 -- Data Tabel Pendaftaran --
-INSERT INTO pendaftaran 
-(id_pendaftaran, id_mahasiswa, id_program, tanggal_daftar, status_pengajuan)
-VALUES 
-('P001', 'M001', 'PB001', '2026-10-01', 'Diterima'), 
-('P002', 'M002', 'PB001', '2026-10-02', 'Dalam Verifikasi'), 
-('P003', 'M003', 'PB002', '2026-10-05', 'Terkirim');
+INSERT INTO pendaftaran
+(id_pendaftaran, id_mahasiswa, id_program, tanggal_daftar,
+ status_pengajuan, catatan_verifikasi, tanggal_verifikasi)
+VALUES
+('P001', 'M001', 'PB001', '2026-10-01', 'Diterima', NULL, NULL),
+('P002', 'M002', 'PB001', '2026-10-02', 'Dalam Verifikasi', NULL, NULL),
+('P003', 'M003', 'PB002', '2026-10-05', 'Terkirim', NULL, NULL);
 
 -- Tabel Berkas Pendaftaran --
 CREATE TABLE berkas_pendaftaran (
