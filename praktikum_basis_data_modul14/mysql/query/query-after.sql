@@ -1,4 +1,4 @@
-
+-- Query setelah optimisasi (pemilihan kolom spesifik & agregasi)
 
 EXPLAIN
 SELECT
