@@ -1,4 +1,4 @@
-
+-- Query sebelum optimisasi
 
 EXPLAIN
 SELECT *
