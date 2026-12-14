@@ -1,1 +1,11 @@
-
+[
+{"type":"header","version":"5.2.3","comment":"Export to JSON plugin for phpMyAdmin"},
+{"type":"database","name":"praktikum_modul11"},
+{"type":"table","name":"mahasiswa","database":"praktikum_modul11","data":
+[
+{"id_mahasiswa":"M001","nim":"264311033","nama_mahasiswa":"Akbar Putra Pratama"},
+{"id_mahasiswa":"M002","nim":"264311036","nama_mahasiswa":"Annisa Nimasturna"},
+{"id_mahasiswa":"M003","nim":"264311052","nama_mahasiswa":"Nazril Desta"}
+]
+}
+]

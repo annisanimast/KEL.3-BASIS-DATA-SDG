@@ -1,1 +1,11 @@
-
+[
+{"type":"header","version":"5.2.3","comment":"Export to JSON plugin for phpMyAdmin"},
+{"type":"database","name":"praktikum_modul11"},
+{"type":"table","name":"pendaftaran","database":"praktikum_modul11","data":
+[
+{"id_pendaftaran":"P001","id_mahasiswa":"M001","id_program":"PB001","tanggal_daftar":"2026-10-01 00:00:00","status_pengajuan":"Diterima","catatan_verifikasi":null,"tanggal_verifikasi":null},
+{"id_pendaftaran":"P002","id_mahasiswa":"M002","id_program":"PB001","tanggal_daftar":"2026-10-02 00:00:00","status_pengajuan":"Dalam Verifikasi","catatan_verifikasi":null,"tanggal_verifikasi":null},
+{"id_pendaftaran":"P003","id_mahasiswa":"M003","id_program":"PB002","tanggal_daftar":"2026-10-05 00:00:00","status_pengajuan":"Terkirim","catatan_verifikasi":null,"tanggal_verifikasi":null}
+]
+}
+]
